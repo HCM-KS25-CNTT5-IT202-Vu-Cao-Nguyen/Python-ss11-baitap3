@@ -1,0 +1,71 @@
+Khởi tạo product_list
+
+Lặp vô hạn
+
+    Hiển thị menu
+
+    Nhập lựa chọn
+
+    Nếu nhập không phải số
+        Báo lỗi
+        Quay lại menu
+
+    Nếu chọn 1
+        Hiển thị danh sách sản phẩm
+
+    Nếu chọn 2
+        Nhập mã sản phẩm
+        Chuẩn hóa mã
+
+        Kiểm tra trùng mã
+            Nếu trùng => báo lỗi
+
+        Nhập tên
+
+        Nhập giá
+        Kiểm tra hợp lệ
+
+        Nhập số lượng
+        Kiểm tra hợp lệ
+
+        Tạo dictionary mới
+
+        append vào product_list
+
+        Thông báo thành công
+
+    Nếu chọn 3
+        Nhập mã cần cập nhật
+
+        Tìm sản phẩm
+
+        Nếu không tìm thấy
+            báo lỗi
+
+        Nếu tìm thấy
+            nhập tên mới
+            nhập giá mới
+            nhập số lượng mới
+
+            cập nhật dữ liệu
+
+            thông báo thành công
+
+    Nếu chọn 4
+        Nhập mã cần xóa
+
+        Tìm sản phẩm
+
+        Nếu không tồn tại
+            báo lỗi
+
+        Nếu tồn tại
+            remove sản phẩm
+            thông báo thành công
+
+    Nếu chọn 5
+        In thông báo thoát
+        break
+
+    Ngược lại
+        Báo lỗi lựa chọn

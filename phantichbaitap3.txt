@@ -1,0 +1,90 @@
+Input
+
+Người dùng nhập:
+
+Lựa chọn menu (1-5)
+Mã sản phẩm (str)
+Tên sản phẩm (str)
+Giá sản phẩm (int)
+Số lượng sản phẩm (int)
+
+Ví dụ:
+
+SP004
+Áo sơ mi nữ
+359000
+12
+Output
+
+Hiển thị:
+
+Danh sách sản phẩm
+Thông báo thêm thành công
+Thông báo cập nhật thành công
+Thông báo xóa thành công
+Các thông báo lỗi
+
+Các kĩ thuật đã sử dụng
+list
+dictionary
+append()
+remove()
+for
+while
+function
+strip()
+upper()
+isdigit()
+enumerate()
+Kiểm tra trùng mã sản phẩm
+Kiểm tra dữ liệu số nguyên dương
+Xử lý đầy đủ các edge cases được yêu cầu.
+
+
+Đề xuất giải pháp
+Cấu trúc dữ liệu
+
+Sử dụng:
+
+list[dict]
+
+Ví dụ:
+
+product_list = [
+    {
+        "product_id": "SP001",
+        "product_name": "Áo polo nam",
+        "price": 299000,
+        "quantity": 20
+    }
+]
+Các hàm cần xây dựng
+Hiển thị sản phẩm
+display_products()
+
+Duyệt danh sách bằng enumerate().
+
+Tìm sản phẩm theo mã
+find_product(product_id)
+
+Trả về dictionary sản phẩm nếu tìm thấy.
+
+Chuẩn hóa mã sản phẩm
+product_id.strip().upper()
+
+Ví dụ:
+
+"  sp004  "
+
+↓
+
+"SP004"
+Kiểm tra số nguyên dương
+
+Dùng:
+
+value.isdigit()
+
+và
+
+int(value) > 0
